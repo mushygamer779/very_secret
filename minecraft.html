@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .some_class {
+            transition: 0.67s;
+        }
+        
+        .some_class:hover {
+            transform: scale(1.4);
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+        }
+
+    
+        div {
+            font-size: 20px;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .none {
+            margin-bottom: 30px;
+           transform: scale(15);
+            color: red;
+            transition: 0.2s;
+           
+        }
+    </style>
+</head>
+<body>
+    <h1>Minecraft</h1>
+    <p>Minecraft is a sandbox video game developed by Mojang Studios. It was created
+    by Markus Persson and released in 2011. The game allows players to build and explore virtual worlds made up of blocks. Players can gather resources, craft items, and create structures in a procedurally generated world. Minecraft has become one of the best-selling video games of all time, with a large and active player base.</p>
+    <p> some random crap <span class="some_class">gooners</span> are players who are part of a community or group in Minecraft, often working together to build and explore.</p>
+    <div></div>
+    <script>
+        document.querySelector(".some_class").addEventListener("click", () => {
+            HTML = "<h1>goon</h1>";
+            document.querySelector("div").classList.add("none");
+            document.querySelector("div").innerHTML = HTML;
+
+            setTimeout(() => {
+                document.querySelector("div").innerHTML = "";
+                document.querySelector("div").classList.remove("none");
+            }, 2000);
+        })
+    </script>
+</body>
+</html>
